@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {   margin :0%;   padding : 0% ; }
+        html , body { width : 100% ; height : 100% ; }
+
+        nav {
+               display : flex ; background-color: black; color : white ; justify-content: space-between; 
+               align-items: center;  height : 40px; padding : 20px  60px ;}
+        nav h1 { font-size: 24px; color :rgb(41, 117, 210); }
+        .nav-logo a { margin-left: 20px ; color : white ; text-decoration: none; }
+        .nav-logo a:hover { color: rgb(50, 159, 210);}
+
+        .hero {
+            display: flex; justify-content: center; flex-direction: column; align-items: center; height: 700px;background-color: rgb(48, 48, 90); color : white;padding :100px 80px; text-align: center;
+        }
+        
+       .hero span {
+        color: aqua;
+       
+       }
+       
+       .hero h1 {
+        width : 640px ;
+        /* height: 120px; */
+        font-size: 70px;
+        font-weight: 800;
+        /* display: flex;
+        align-items: center;
+        justify-content: center; */
+       }
+       .paira {width : 600px  ; height : 120px ;font-size: 18px ; margin : 20px; display: flex; align-items: center; justify-content: center;
+       }
+       .btn {
+        width : 110px  ;
+        height : 44px ;
+        background-color: aqua;
+      
+        margin : 30px ;
+        border: 2px solid black;
+        border-radius: 10px;
+
+       }
+       .hero1 {
+        
+        height:590px ;
+        background-color: rgb(50, 159, 210);
+        padding : 100px 80px ;
+       
+       }
+       .hero11 {
+        display: flex;
+        align-items: center;
+       }
+       .hero11 span {
+        width: 350px ;
+        height: 350px;
+        border : 1px solid black;
+      
+      
+        background-image: url("https://fastly.picsum.photos/id/545/400/400.jpg?hmac=h_D-RM9NcBTbzGWyh8Mmc9oSyS5AAo3tvZ2wyJ8dZjM");
+        background-size:contain;
+        border-radius: 7px;
+       
+       }
+       .hero11 p {
+        width : 780px ;
+        height : 108px ;
+        position :absolute;
+        right : 100px;
+       
+       }
+       .hero11 h1 {
+        /* position :absolute;
+        top : 10px ; */
+        width : 40px ;
+        color : white ;
+       }
+       .hero2 {
+      
+        height : 490px ;
+      
+        background-color: rosybrown;
+        padding : 100px 80px ;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color : white ;
+        
+       }
+       .hero2 span {  height :10px ;background-color: blue; 
+
+       } 
+       .hero21 {
+        width: 1000px;
+       }
+       .hero22 {
+        width : 900px ;
+       }
+       .hero23 {
+        width : 950px ;
+       }
+
+
+       .hero3 , .hero4{
+        /* height : 450px ; */
+        background-color: rgb(173, 142, 142);
+        padding : 100px 80px ;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       
+       }
+       .hero3 .gred {
+        /* width :1102px ;
+        height : 206px ; */
+
+         display: grid;
+         align-items: center;
+        grid-template-columns: repeat(3,.1fr);
+          gap : 25px ;
+        
+       }
+       /* .service {
+        width : 1102px ;
+        height :247px;
+       } */
+       .hero31 {
+        width :350px ;
+        height : 104px ;
+       
+        border :1px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        font-size: 16px;
+        background-color: rgb(72, 59, 59);
+       
+      
+        
+       
+        
+        
+       }
+       .hero4 .gred { display: grid;
+         align-items: center;
+        grid-template-columns: repeat(3,1fr);
+        gap : 25px;
+       
+       }
+       .hero41 {
+        width :350px ;
+        height : 77px ;
+         border :1px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        font-size: 16px;
+        background-color: rgb(72, 59, 59);
+        
+           
+       }
+
+
+       .hero5
+       {
+        padding : 100px 80px ;
+        background-color: rgb(114, 139, 170);
+        
+       }
+       .hero51 {
+        
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+       gap: 20px;
+       
+       
+       
+       }
+       .image1 {
+        width :264px ;
+        height :264px;
+       
+       
+       border-radius: 20px ;
+       
+       }
+       .image2 {
+        display: flex;
+        
+        justify-content: center;
+        align-items: center;
+       }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>
+            MyPortfolio
+        </h1>
+        <span class =" nav-logo">
+            <a href ="" > home</a>
+             <a href ="" > about</a>
+              <a href ="" > skill </a>
+               <a href ="" >services</a>
+                <a href ="" >project</a>
+                 <a href ="" > gallery</a>
+                  <a href ="" > blog</a>
+                   <a href ="" > contact</a>
+        </span>
+    </nav>
+
+    <section>
+       <div class="hero">
+        <h1> Hi, I'm <span> Amit Singh</span></h1>
+        <p class = "paira">I build beautiful, modern, and responsive websites <br> with clean design and strong performance.</p>
+        <button class ="btn">here</button> 
+   </div>
+
+    <div class="hero1">
+        <h1> About me</h1>
+   <div class="hero11">
+         <span>   </span>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum dolor sit <br>
+            amet consectetur adipisicing elit. Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum dolor sit amet consectetur<br>
+             adipisicing elit. Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+    </div>
+
+    
+      <div class="hero2">
+       <div> <h1> Skills</h1>  </div> <br>
+
+       <p> CSS</p> <span> </span> <br>
+        <p> HTML</p> <span class ="hero21"> </span><br>
+       <p> JavaScript</p> <span class =" hero22"> </span><br>
+       <p> UI design</p> <span  class = "hero23"> </span>
+        </div>
+
+
+        <div class="hero3">
+          <div class="service"> <h1> service</h1>
+          <div class="gred">  <div id="hero31" class="hero31">  Web Design with modern UI/UX principles.</div>
+            <div id="hero32"class="hero31"> Frontend Development using latest tech. </div>
+            <div id="hero33" class="hero31"> SEO optimization for better ranking. </div>
+            <div id="hero34" class="hero31"> Website maintenance and updates. </div>
+            <div id="hero35" class="hero31"> Responsive mobile-first design. </div>
+            <div id="hero36" class="hero31">Custom project development.  </div></div> </div> 
+
+        </div>
+
+        <div class="hero4">
+          <div class="service">  <h1> project</h1>
+             <div class="gred">  <div id="hero41" class="hero41"> E-commerce Website</div>
+            <div id="hero42"class="hero41"> Portfolio Website </div>
+            <div id="hero43" class="hero41">Landing Page </div>
+            <div id="hero44" class="hero41">Dashboard UI </div>
+            <div id="hero45" class="hero41">Blog Website </div>
+            <div id="hero46" class="hero41">Animation Project.  </div></div> </div>  </div>
+
+
+        </div>
+
+
+        <div class="hero5">
+            <h1> Gallery</h1>
+           <div class="hero51">
+           <div class="image2" >  <img class="image1" src="https://picsum.photos/300?1"> </div>
+             <div class="image2" > <img class="image1" src="https://picsum.photos/300?2"></div>
+              <div class="image2"  ><img class="image1" src="https://picsum.photos/300?3"> </div>
+               <div class="image2" > <img class="image1" src="https://picsum.photos/300?4"></div> 
+                <div class="image2" ><img class="image1" src="https://picsum.photos/300?5"> </div>
+                 <div class="image2" ><img class="image1" src="https://picsum.photos/300?6"> </div>
+                 <div class="image2" ><img class="image1" src="https://picsum.photos/300?7"> </div>
+                 <div class="image2"><img class="image1" src="https://picsum.photos/300?8"> </div> </div> 
+
+        </div>
+   </section>
+</body>
+</html>
